@@ -8,7 +8,7 @@ Static HTML + CSS, no build step. Hosted with GitHub Pages.
 
 - `index.html` — home page
 - `jet-slalom.html` — Jet Slalom (jet-ski slalom arcade game, in testing)
-- `tonal-pool.html` — Tonal Pool (calm meditation pool app, in testing)
+- `meditation-pool.html` — Meditation Pool (calm meditation pool app, in testing)
 - `jet-free.html` — Jet Free (tiny portrait flyer game, in testing)
 - `404.html` — retro "page not found" page
 - `style.css` — the whole orange 90s look and feel
