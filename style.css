@@ -326,6 +326,16 @@ footer.site-footer a { color: var(--link); }
   gap: 14px;
 }
 
+/* Wide feature-graphic banner above the screenshot grid */
+.feature-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 4px ridge var(--orange);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.15);
+  margin-bottom: 14px;
+}
+
 .shots figure {
   margin: 0;
   background: #fff;
