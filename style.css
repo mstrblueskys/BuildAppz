@@ -26,8 +26,9 @@ body {
   line-height: 1.6;
 }
 
-/* Retro terminal font for headings (loaded from Google Fonts, VT323) */
-.banner h1, .panel h2, .app-hero .app-name {
+/* Retro terminal font for the big banner + app titles only (VT323).
+   Section headings stay Trebuchet bold — VT323 is too thin to read there. */
+.banner h1, .app-hero .app-name {
   font-family: "VT323", "Courier New", monospace;
   letter-spacing: 1px;
 }
