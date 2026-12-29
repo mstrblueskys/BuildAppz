@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mstrblueskys — Building simple apps like the old internet</title>
+<meta name="description" content="mstrblueskys builds small, simple Android apps the way the old internet used to be: no bloat, no nonsense.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="banner">
+    <h1>~*~ mstrblueskys ~*~</h1>
+    <p class="tagline">Small apps. Simple times. Made with love (and orange).</p>
+    <div class="marquee"><span>
+      ★ Welcome to my little corner of the internet ★ I build apps that are SIMPLE — like the old internet days ★ No bloat, no fuss, just fun ★ Jet Slalom &bull; Tonal Pool &bull; Jet Free ★ Thanks for stopping by! ★
+    </span></div>
+  </div>
+
+  <nav class="retro-nav">
+    <a href="index.html" class="here">HOME</a>
+    <a href="jet-slalom.html">JET SLALOM</a>
+    <a href="tonal-pool.html">TONAL POOL</a>
+    <a href="jet-free.html">JET FREE</a>
+  </nav>
+
+  <div class="panel">
+    <h2>Hello &amp; welcome, fellow netizen!</h2>
+    <p>
+      I'm <strong>mstrblueskys</strong>, and I build Android apps.
+      Not the kind with a hundred subscriptions, pop-ups, and dark patterns —
+      the kind that's just... an app. You open it, it does its thing, you close it.
+    </p>
+    <p>
+      Think of the old internet: simple pages, honest buttons, things you could
+      actually understand at a glance. That's the vibe I'm chasing with these.
+      Small apps, built the old-fashioned way, one at a time.
+    </p>
+    <p class="blink" style="text-align:center; color:var(--orange-deep); font-weight:bold;">
+      ★ Right now everything below is in testing — but the store shelves are coming! ★
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>The Apps</h2>
+    <table class="app-table">
+      <tr>
+        <th>App</th>
+        <th>What it is</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td><a href="jet-slalom.html">Jet Slalom</a></td>
+        <td>A fast, simple jet-ski slalom game. Weave the course, keep it clean, beat your time.</td>
+        <td><span class="badge badge-testing">IN TESTING</span></td>
+      </tr>
+      <tr>
+        <td><a href="tonal-pool.html">Tonal Pool</a></td>
+        <td>A calm, meditative pool app. Tilt to guide the waves, shake to clear the board, breathe.</td>
+        <td><span class="badge badge-testing">IN TESTING</span></td>
+      </tr>
+      <tr>
+        <td><a href="jet-free.html">Jet Free</a></td>
+        <td>A tiny portrait flyer game. Steer, dodge, survive. That's it. That's the app.</td>
+        <td><span class="badge badge-testing">IN TESTING</span></td>
+      </tr>
+    </table>
+  </div>
+
+  <hr class="rainbow-hr">
+
+  <div class="panel">
+    <h2>The house rules</h2>
+    <ul class="feature-list">
+      <li>Apps should be <strong>simple</strong> — one idea, done well.</li>
+      <li>No dark patterns. No nagging. No "premium" nonsense baked into the concept.</li>
+      <li>If it doesn't feel fun in the first minute, it goes back to the drawing board.</li>
+      <li>Retro feelings welcome. Orange is my favorite color, so orange it is.</li>
+    </ul>
+    <p class="construction">🚧 More apps under construction 🚧</p>
+  </div>
+
+  <div class="counter-box">
+    You are visitor number<br>
+    <span class="digits" id="hitcounter">0000000</span><br>
+    <small>(ok, it's your own browser's count — but it <em>feels</em> official)</small>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      &copy; 2026 mstrblueskys &bull; Built by hand, hosted on GitHub<br>
+      <small>Best viewed with your eyes. Best experienced on a phone.</small>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+// A little retro hit counter. Purely local, purely fun.
+(function () {
+  var key = 'mb…ount';
+  var n = 0;
+  try { n = parseInt(localStorage.getItem(key) || '0', 10) + 1; } catch (e) {}
+  try { localStorage.setItem(key, String(n)); } catch (e) {}
+  var el = document.getElementById('hitcounter');
+  if (el) el.textContent = String(Math.max(n, 1)).padStart(7, '0');
+})();
+</script>
+</body>
+</html>

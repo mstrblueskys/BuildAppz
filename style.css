@@ -1,0 +1,301 @@
+/* mstrblueskys — BuildAppz
+   A little corner of the old internet. Orange, obviously. */
+
+:root {
+  --orange: #ff6600;
+  --orange-hot: #ff8c1a;
+  --orange-deep: #cc5200;
+  --cream: #fff8e7;
+  --paper: #fffdf5;
+  --ink: #332200;
+  --link: #0000ee;
+  --link-visited: #551a8b;
+  --teal: #008080;
+  --red: #cc0000;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255,102,0,0.04) 0 12px, transparent 12px 24px);
+  color: var(--ink);
+  font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Segoe Print", cursive, sans-serif;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* ===== Header banner ===== */
+.banner {
+  background: linear-gradient(180deg, var(--orange-hot), var(--orange) 55%, var(--orange-deep));
+  border: 4px ridge var(--orange);
+  border-radius: 6px;
+  padding: 18px 12px 14px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 0 var(--orange-deep);
+  margin-bottom: 14px;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+  letter-spacing: 1px;
+}
+
+.banner .tagline {
+  margin: 6px 0 0;
+  font-size: clamp(0.85rem, 2.5vw, 1.05rem);
+  color: #fff3e0;
+  text-shadow: 1px 1px 0 var(--orange-deep);
+}
+
+/* Scrolling marquee (CSS only, pauses for reduced-motion users) */
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  border-top: 2px dashed rgba(255,255,255,0.6);
+  border-bottom: 2px dashed rgba(255,255,255,0.6);
+  margin-top: 12px;
+  padding: 4px 0;
+  font-size: 0.85rem;
+  color: #fffbe8;
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 22s linear infinite;
+}
+
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee span { animation: none; padding-left: 0; }
+  .blink { animation: none !important; }
+}
+
+/* ===== Nav ===== */
+nav.retro-nav {
+  text-align: center;
+  background: var(--paper);
+  border: 3px double var(--orange);
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+
+nav.retro-nav a {
+  color: var(--link);
+  font-weight: bold;
+  text-decoration: underline;
+  padding: 4px 10px;
+  display: inline-block;
+  min-height: 44px;
+  line-height: 1.4;
+}
+
+nav.retro-nav a:visited { color: var(--link-visited); }
+nav.retro-nav a:hover { background: var(--orange); color: #fff; text-decoration: none; }
+nav.retro-nav .here {
+  background: var(--orange);
+  color: #fff;
+  border-radius: 3px;
+  text-decoration: none;
+}
+
+/* ===== Panels ===== */
+.panel {
+  background: var(--paper);
+  border: 4px ridge var(--orange-hot);
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.panel h2 {
+  margin: 0 0 10px;
+  color: var(--orange-deep);
+  font-size: 1.35rem;
+  border-bottom: 3px double var(--orange);
+  padding-bottom: 6px;
+}
+
+.panel h3 { color: var(--teal); margin: 14px 0 6px; }
+
+/* ===== App cards (table-style, very 90s) ===== */
+table.app-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--paper);
+}
+
+table.app-table th {
+  background: var(--orange);
+  color: #fff;
+  padding: 8px 10px;
+  border: 2px solid var(--orange-deep);
+  text-align: left;
+  font-size: 1rem;
+}
+
+table.app-table td {
+  border: 2px solid var(--orange-hot);
+  padding: 10px;
+  vertical-align: top;
+  background: #fff;
+}
+
+table.app-table tr:nth-child(even) td { background: #fff6e3; }
+
+table.app-table a { color: var(--link); font-weight: bold; }
+table.app-table a:visited { color: var(--link-visited); }
+
+/* ===== Badges ===== */
+.badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 3px;
+  border: 2px solid;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.badge-testing {
+  color: var(--red);
+  border-color: var(--red);
+  background: #ffe8e0;
+  animation: blink 1.2s steps(2, start) infinite;
+}
+
+.badge-soon {
+  color: var(--teal);
+  border-color: var(--teal);
+  background: #e0f5f5;
+}
+
+@keyframes blink {
+  50% { opacity: 0.25; }
+}
+
+/* ===== Fun bits ===== */
+.blink { animation: blink 1s steps(2, start) infinite; }
+
+.rainbow-hr {
+  border: none;
+  height: 6px;
+  margin: 18px 0;
+  background: repeating-linear-gradient(
+    90deg,
+    #ff6600 0 40px, #ffcc00 40px 80px, #33aa33 80px 120px,
+    #0088cc 120px 160px, #9933cc 160px 200px
+  );
+  border-radius: 3px;
+}
+
+.construction {
+  text-align: center;
+  font-weight: bold;
+  color: var(--orange-deep);
+  margin: 10px 0;
+}
+
+.counter-box {
+  text-align: center;
+  margin: 16px 0;
+  font-size: 0.85rem;
+}
+
+.counter-box .digits {
+  font-family: "Courier New", monospace;
+  background: #000;
+  color: #33ff33;
+  padding: 3px 10px;
+  border: 3px inset #888;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+footer.site-footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #8a6d3b;
+  border-top: 3px double var(--orange);
+  padding: 12px 0 24px;
+  margin-top: 20px;
+}
+
+footer.site-footer a { color: var(--link); }
+
+/* ===== App page specifics ===== */
+.app-hero {
+  text-align: center;
+  padding: 10px 0 4px;
+}
+
+.app-hero .app-name {
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  color: var(--orange-deep);
+  margin: 0;
+  text-shadow: 1px 1px 0 #ffd9b3;
+}
+
+.app-hero .app-sub {
+  color: var(--teal);
+  font-style: italic;
+  margin: 4px 0 0;
+}
+
+.feature-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.feature-list li {
+  padding: 4px 0 4px 26px;
+  position: relative;
+}
+
+.feature-list li::before {
+  content: "►";
+  color: var(--orange);
+  position: absolute;
+  left: 6px;
+}
+
+.status-note {
+  background: #fff3e0;
+  border: 3px dashed var(--orange);
+  border-radius: 6px;
+  padding: 10px 14px;
+  text-align: center;
+  font-weight: bold;
+  color: var(--orange-deep);
+}
+
+.back-top {
+  text-align: center;
+  margin: 18px 0 6px;
+}
+
+.back-top a {
+  color: var(--link);
+  font-weight: bold;
+}
+
+@media (max-width: 560px) {
+  table.app-table td, table.app-table th { padding: 7px; font-size: 0.9rem; }
+}
