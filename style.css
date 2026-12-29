@@ -1,5 +1,5 @@
 /* mstrblueskys — BuildAppz
-   A little corner of the old internet. Orange, obviously. */
+   Apps without algos. Simple, to the point. Orange, obviously. */
 
 :root {
   --orange: #ff6600;
@@ -22,15 +22,16 @@ body {
   background-image:
     repeating-linear-gradient(45deg, rgba(255,102,0,0.04) 0 12px, transparent 12px 24px);
   color: var(--ink);
-  font-family: "Trebuchet MS", Verdana, Geneva, sans-serif;
+  font-family: Verdana, Geneva, "Trebuchet MS", sans-serif;
   line-height: 1.6;
 }
 
-/* Retro terminal font for the big banner + app titles only (VT323).
-   Section headings stay Trebuchet bold — VT323 is too thin to read there. */
+/* Vintage display type for the big banner + app titles: bold typewriter
+   (Courier New) — readable at size, very old-internet. No web fonts. */
 .banner h1, .app-hero .app-name {
-  font-family: "VT323", "Courier New", monospace;
-  letter-spacing: 1px;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
 
 .wrap {
